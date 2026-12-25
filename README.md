@@ -1,5 +1,7 @@
 # LCARS TNG Theme for TURZX 3.5" Display
 
+[![Visitors](https://hits.sh/github.com/Ulfenknulfen/LCARS-TURZX-3.5-Display.svg?label=visitors&color=0a7ea4)](https://hits.sh/github.com/Ulfenknulfen/LCARS-TURZX-3.5-Display/)
+
 Star Trek: The Next Generation inspired LCARS theme for the original TURZX software and AIDA64 sensor integration.
 
 ## Overview
